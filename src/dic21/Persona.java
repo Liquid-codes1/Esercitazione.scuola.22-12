@@ -76,7 +76,7 @@ public abstract class Persona
 	
 	
 		
-	public abstract void setAnno(int anno); //metodo astratto, implementazione delegata alle sottoclassi
+	public abstract boolean setAnno(int anno); //metodo astratto, implementazione delegata alle sottoclassi
 	
 	public abstract int getAnno();
 }
