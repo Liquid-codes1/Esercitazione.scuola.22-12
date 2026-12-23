@@ -1,10 +1,10 @@
 package dic21;
 
-public abstract class Docente extends Persona
+public class Docente extends Persona
 {
 	public Docente(String nome, String cognome, int anno)
 	{
-		super(nome, cognome, anno);
+		super(nome, cognome);
 		setAnno(anno);
 		setMateria(materia);
 	}
@@ -14,6 +14,7 @@ public abstract class Docente extends Persona
 	private String materia;
 	private int anno;
 	
+	public Docente() {}
 	
 	public void setMateria(String materia)
 	{
@@ -34,6 +35,7 @@ public abstract class Docente extends Persona
 		case "Arte":
 			this.materia = materia;
 			ripeti = false; 
+			break;
 		default:
 			System.out.println("Materia inserita non valida, si prega di attenersi alle indicazioni fornite!");
 			System.out.println("Inserire la materia da abbinare al/la docente (Inserire una delle seguenti e rispettare la maiuscola: Scienze, Italiano, Matematica, Geografia, 								Storia, Inglese, Religione, Educazione Fisica, Arte): ");
@@ -55,10 +57,7 @@ public abstract class Docente extends Persona
 	
 	public void setAnno(int anno)
 	{
-		boolean ripeti = true;
 		
-		do
-		{
 			if(anno < 1996 || anno > 1966)
 			{
 				System.out.println("Anno di nascita inserito non valido. Inserimento del docente annullato!");
@@ -66,9 +65,8 @@ public abstract class Docente extends Persona
 			}else
 			{
 				this.anno = anno;
-				ripeti = false;
+
 			}
-		}while(ripeti);
 	}
 	
 	

@@ -30,13 +30,28 @@ public class ScuolaTest
 		System.out.println("7. Esci dal programma.");
 		System.out.println("");
 		
+		
 		int ciclo = inputNumeri.nextInt();
 		
 		switch(ciclo)
 		{
 		case 1:
+			Studente mioStudente = new Studente();
+			
+			System.out.println("Inserire il nome dello studente(lunghezza minima di 2 caratteri, lunghezza massima di 12 caratteri):");
+			mioStudente.setNome(inputTesto.nextLine());
+			System.out.println("Inserire il cognome dello studente(lunghezza minima di 2 caratteri, lunghezza massima di 12 caratteri):");
+			mioStudente.setCognome(inputTesto.nextLine());
+			System.out.println("Inserisci l'anno di nascita dello studente: ");
+			mioStudente.setAnno(inputNumeri.nextInt());
+			System.out.println("Inserisci la classe dello studente (da 1 a 5): ");
+			mioStudente.setClasse(inputNumeri.nextInt());
+			System.out.println("Inserisci la sezione della classe dello studente (dalla A alla D, rispettare la maiuscola): ");
+			mioStudente.setSezione(inputTesto.nextLine().toUpperCase().charAt(0));
+			
 			break;
 		case 2:
+			Docente mioDocente = new Docente();
 			break;
 		case 3:
 			break;

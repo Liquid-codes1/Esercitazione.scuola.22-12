@@ -1,20 +1,22 @@
 package dic21;
 
-public abstract class Studente extends Persona
+public class Studente extends Persona
 {
 	public Studente(String nome, String cognome, int anno)
 	{
-		super(nome, cognome, anno); 
+		super(nome, cognome); 
 		setAnno(anno);
 		setClasse(classe);
 		setSezione(sezione);
 	}
 	
+	
+	
 	private int classe;
 	private char sezione;
 	private int anno;
 	
-	
+	public Studente() {}
 	
 	public void setClasse(int classe)
 	{
@@ -74,19 +76,17 @@ public abstract class Studente extends Persona
 	
 	
 	@Override
-	
 	public void setAnno(int anno)
 	{
-		boolean ripeti = true;
 		
-		if(anno < 2014 && anno > 2021)
+		if(anno < 2014 || anno > 2021)
 		{
 			System.out.println("Anno inserito non valido. Inserimento dello studente annullato!");
 			System.out.println("");
+			return;
 		}else
 		{
 			this.anno = anno;
-			ripeti = false;
 		}
 	}
 	
@@ -94,6 +94,13 @@ public abstract class Studente extends Persona
 	public int getAnno()
 	{
 		return anno;
+	}
+	
+	
+	
+	public void certificato()
+	{
+		
 	}
 	
 }

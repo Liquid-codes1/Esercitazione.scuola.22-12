@@ -8,11 +8,11 @@ public abstract class Persona
 	Scanner inputNum = new Scanner(System.in);
 	
 	
-	public Persona(String nome, String cognome, int anno)
+	public Persona(String nome, String cognome)
 	{
 		setNome(nome);
 		setCognome(cognome);
-		setAnno(anno);
+
 	}
 	
 	
